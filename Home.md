@@ -1,6 +1,6 @@
 MeetUp Store Shape:
 
-``` store = {
+```js store = {
   session: {},
   groups: {
     allGroups: {
@@ -46,4 +46,4 @@ MeetUp Store Shape:
       Attendees: [attendeeData],
     },
   },
-}; ```
+};
