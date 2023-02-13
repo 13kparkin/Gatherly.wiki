@@ -3,11 +3,14 @@ MeetUp Store Shape:
 ```js store = {
   session: {},
   groups: {
-    allGroups: {
+    allGroups:{ 
+        Groups: {
       [groupId]: {
         groupData,
       },
       optionalOrderedList: [],
+       },
+      },
     },
     singleGroup: {
       groupData,
